@@ -22,7 +22,7 @@
 | النظام | الملف |
 |---|---|
 | ويندوز 64 بت | `Orkan-Windows-x64-v1.9.7z.001` إلى `.007` (7 أجزاء) |
-| أندرويد | [`Orkan-1.9.apk`](https://github.com/svmovo/orkan/releases/download/v1.9/Orkan-1.9.apk) (ملف مباشر، من غير أرشيف) |
+| أندرويد | [أحدث ملف `Orkan-….apk`](https://github.com/svmovo/orkan/releases/latest) من صفحة آخر إصدار (ملف مباشر، من غير أرشيف) |
 
 > الملفات مشفّرة بكلمة سر. اللي معاه كلمة السر بس يقدر يفتحها.
 
@@ -37,7 +37,7 @@
 5. لو ويندوز ظهّر "SmartScreen": اضغط "More info" ثم "Run anyway". البرنامج مش موقّع رقميًا.
 
 ## التثبيت على أندرويد
-1. نزّل `Orkan-1.9.apk` من الرابط فوق (مفيش أرشيف ولا باسورد).
+1. نزّل ملف `Orkan-….apk` من أحدث إصدار (الرابط فوق) (مفيش أرشيف ولا باسورد).
 2. افتح الملف. أندرويد هيطلب السماح بالتثبيت من مصادر غير معروفة: اسمح للتطبيق اللي فتحت منه الملف.
 3. لو ظهرت رسالة Play Protect اختار "تثبيت على أي حال".
 4. البيانات بتتخزن على الموبايل ده بس ومش بتتزامن مع الكمبيوتر. خد بالك من الحذف وفقدان الموبايل.
@@ -76,7 +76,7 @@ Get the files from **[Releases](../../releases/latest)**.
 | Platform | File |
 |---|---|
 | Windows x64 | `Orkan-Windows-x64-v1.9.7z.001` to `.007` (7 parts) |
-| Android | [`Orkan-1.9.apk`](https://github.com/svmovo/orkan/releases/download/v1.9/Orkan-1.9.apk) (direct file, no archive) |
+| Android | [latest `Orkan-….apk`](https://github.com/svmovo/orkan/releases/latest) from the newest release (direct file, no archive) |
 
 > The archives are encrypted with a password (AES-256). Only people who have the password can open them.
 
@@ -91,7 +91,7 @@ Orkan is a commercial product. To buy a licence and receive the password, contac
 5. If Windows SmartScreen appears, click "More info", then "Run anyway". The app is not code-signed.
 
 ## Install on Android
-1. Download `Orkan-1.9.apk` from the link above (no archive, no password).
+1. Download the `Orkan-….apk` file from the latest release (link above) (no archive, no password).
 2. Open the file. Android asks you to allow installs from unknown sources: allow it for the app you opened the file from.
 3. If Play Protect warns you, choose "Install anyway".
 4. Data is stored only on that phone and does not sync with the PC. Uninstalling the app or losing the phone loses the data.
