@@ -21,7 +21,7 @@
 
 | النظام | الملف |
 |---|---|
-| ويندوز 64 بت | `Orkan-Windows-x64-v1.9.7z` |
+| ويندوز 64 بت | `Orkan-Windows-x64-v1.9.7z.001` إلى `.007` (7 أجزاء) |
 | أندرويد | `Orkan-Android-v1.9.7z` (جواه ملف APK) |
 
 > الملفات مشفّرة بكلمة سر. اللي معاه كلمة السر بس يقدر يفتحها.
@@ -30,7 +30,7 @@
 البرنامج للبيع. للحصول على كلمة السر وتفعيل نسختك تواصل مع المطوّر **سامح محمود (svmovo)**: واتساب/موبايل **+20 101 116 7933**، إنستجرام [@svmovo](https://instagram.com/svmovo).
 
 ## التثبيت على ويندوز
-1. نزّل `Orkan-Windows-x64-v1.9.7z` من صفحة الإصدارات.
+1. نزّل الأجزاء السبعة `Orkan-Windows-x64-v1.9.7z.001` حتى `.007` في نفس الفولدر من صفحة الإصدارات، وافتح الجزء 001 بـ 7-Zip.
 2. افتحه ببرنامج [7-Zip](https://www.7-zip.org/) (مجاني) واكتب كلمة السر.
 3. فك الضغط في أي فولدر، وشغّل `Orkan.exe`.
 4. أول مرة: اعمل اسم الجيم وحساب المالك. النسخة التجريبية 30 يوم وحد أقصى 30 عضو. النسخة المفعّلة بدون حد للأعضاء (الحد الوحيد هو مساحة جهازك). بعد التجربة محتاج مفتاح تفعيل من "عن البرنامج".
@@ -75,7 +75,7 @@ Get the files from **[Releases](../../releases/latest)**.
 
 | Platform | File |
 |---|---|
-| Windows x64 | `Orkan-Windows-x64-v1.9.7z` |
+| Windows x64 | `Orkan-Windows-x64-v1.9.7z.001` to `.007` (7 parts) |
 | Android | `Orkan-Android-v1.9.7z` (contains the APK) |
 
 > The archives are encrypted with a password (AES-256). Only people who have the password can open them.
@@ -84,7 +84,7 @@ Get the files from **[Releases](../../releases/latest)**.
 Orkan is a commercial product. To buy a licence and receive the password, contact the developer, Sameh Mahmoud (svmovo): phone/WhatsApp **+20 101 116 7933**, Instagram [@svmovo](https://instagram.com/svmovo).
 
 ## Install on Windows
-1. Download `Orkan-Windows-x64-v1.9.7z` from Releases.
+1. Download all 7 parts `Orkan-Windows-x64-v1.9.7z.001` to `.007` into one folder from Releases, and open part 001 with 7-Zip.
 2. Open it with [7-Zip](https://www.7-zip.org/) (free) and enter the password.
 3. Extract to any folder and run `Orkan.exe`.
 4. First run: set the gym name and owner account. The trial lasts 30 days and is capped at 30 members. An activated copy has no member limit (only your disk space). After the trial you need an activation key (About page).
